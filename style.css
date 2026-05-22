@@ -1,27 +1,22 @@
-/* Google Font */
+
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
 
-/* Reset */
 *{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
-/* Body */
 body{
     font-family: 'Poppins', sans-serif;
     background: linear-gradient(to right, #0f172a, #1e293b);
     color: white;
     line-height: 1.6;
 }
-
-/* Smooth Scroll */
 html{
     scroll-behavior: smooth;
 }
 
-/* Header */
 header{
     height: 100vh;
     display: flex;
@@ -48,7 +43,6 @@ header p{
     color: #e2e8f0;
 }
 
-/* Navigation */
 nav{
     position: fixed;
     width: 100%;
@@ -79,7 +73,6 @@ nav ul li a:hover{
     color: #38bdf8;
 }
 
-/* Section Common */
 section{
     padding: 80px 10%;
 }
@@ -91,7 +84,6 @@ section h2{
     color: #38bdf8;
 }
 
-/* About Section */
 .about{
     display: flex;
     justify-content: center;
@@ -123,7 +115,6 @@ section h2{
     color: #cbd5e1;
 }
 
-/* Skills */
 .skill-box{
     display: flex;
     justify-content: center;
@@ -147,7 +138,6 @@ section h2{
     border: 1px solid white;
 }
 
-/* Projects */
 .projects-container{
     display: flex;
     justify-content: center;
@@ -177,8 +167,6 @@ section h2{
 .project-card p{
     color: #cbd5e1;
 }
-
-/* Buttons */
 .btn{
     display: inline-block;
     margin-top: 20px;
@@ -196,7 +184,6 @@ section h2{
     transform: scale(1.05);
 }
 
-/* Contact */
 .contact{
     text-align: center;
 }
@@ -205,8 +192,6 @@ section h2{
     margin-bottom: 15px;
     font-size: 18px;
 }
-
-/* Footer */
 footer{
     text-align: center;
     padding: 20px;
@@ -215,7 +200,6 @@ footer{
     margin-top: 40px;
 }
 
-/* Responsive Design */
 @media(max-width: 768px){
 
     header h1{
