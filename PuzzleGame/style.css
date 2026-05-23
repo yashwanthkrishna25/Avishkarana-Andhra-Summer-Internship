@@ -1,0 +1,72 @@
+/* style.css */
+
+body{
+  margin:0;
+  padding:0;
+  font-family: Arial, sans-serif;
+  background:#222;
+  color:white;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  height:100vh;
+}
+
+.container{
+  text-align:center;
+}
+
+h1{
+  margin-bottom:20px;
+}
+
+.game-board{
+  width:320px;
+  height:320px;
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  grid-template-rows:repeat(3,1fr);
+  gap:5px;
+  margin-bottom:20px;
+}
+
+.tile{
+  background:#3498db;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:32px;
+  font-weight:bold;
+  border-radius:10px;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.tile:hover{
+  background:#2980b9;
+}
+
+.empty{
+  background:#111;
+  cursor:default;
+}
+
+button{
+  padding:10px 20px;
+  border:none;
+  border-radius:5px;
+  background:#27ae60;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+}
+
+button:hover{
+  background:#1e8449;
+}
+
+#message{
+  margin-top:15px;
+  font-size:20px;
+  color:#f1c40f;
+}
